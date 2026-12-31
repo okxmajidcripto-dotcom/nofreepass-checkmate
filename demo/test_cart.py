@@ -11,3 +11,7 @@ def test_no_discount():
 
 def test_full_discount():
     assert total_with_discount(42, 100) == 0.0
+
+
+def test_quarter_off():
+    assert total_with_discount(200, 25) == 150.0
